@@ -1,6 +1,76 @@
 ---
 ---
 
+
+@article{lamont20243d,
+  bibtex_show={true},
+  abbr={NeurIPS},
+  selected={true},
+  title={3D-Prover: Diversity Driven Theorem Proving With Determinantal Point Processes},
+  author={Lamont, Sean and Walder, Christian and Dezfouli, Amir and Montague, Paul and Norrish, Michael},
+  journal={NeurIPS},
+  year={2025},
+  url={https://github.com/sean-lamont/3D-Prover},
+    arxiv={2410.11133},
+    abstract={A key challenge in automated formal reasoning is the intractable search space,
+which grows exponentially with the depth of the proof. This branching is caused
+by the large number of candidate proof tactics which can be applied to a given
+goal. Nonetheless, many of these tactics are semantically similar or lead to an
+execution error, wasting valuable resources in both cases. We address the problem
+of effectively pruning this search, using only synthetic data generated from previous
+proof attempts. We first demonstrate that it is possible to generate semantically
+aware tactic representations which capture the effect on the proving environment,
+likelihood of success, and execution time. We then propose a novel filtering
+mechanism which leverages these representations to select semantically diverse
+and high quality tactics, using Determinantal Point Processes. Our approach, 3D-
+Prover, is designed to be general, and to augment any underlying tactic generator.
+We demonstrate the effectiveness of 3D-Prover on the miniF2F and LeanDojo
+benchmarks by augmenting popular open source proving LLMs. We show that
+our approach leads to an increase in the overall proof rate, as well as a significant
+improvement in the tactic success rate, execution time and diversity. We make our
+code available at https://github.com/sean-lamont/3D-Prover.}
+
+}
+
+
+@inproceedings{lamont2024bait,
+bibtex_show={true},
+abbr={AAAI},
+selected={true},
+  title={BAIT: Benchmarking (embedding) architectures for interactive theorem-proving},
+  author={Lamont, Sean and Norrish, Michael and Dezfouli, Amir and Walder, Christian and Montague, Paul},
+  booktitle={Proceedings of the AAAI Conference on Artificial Intelligence},
+  volume={38},
+  number={9},
+  pages={10607--10615},
+  year={2024},
+  website={https://sean-lamont.github.io/bait/},
+  abstract={Artificial Intelligence for Theorem Proving has given rise to
+a plethora of benchmarks and methodologies, particularly in
+Interactive Theorem Proving (ITP). Research in the area is
+fragmented, with a diverse set of approaches being spread
+across several ITP systems. This presents a significant chal-
+lenge to the comparison of methods, which are often complex
+and difficult to replicate.
+Addressing this, we present BAIT, a framework for fair and
+streamlined comparison of learning approaches in ITP. We
+demonstrate BAIT’s capabilities with an in-depth comparison,
+across several ITP benchmarks, of state-of-the-art architec-
+tures applied to the problem of formula embedding. We find
+that Structure Aware Transformers perform particularly well,
+improving on techniques associated with the original prob-
+lem sets. BAIT also allows us to assess the end-to-end prov-
+ing performance of systems built on interactive environments.
+This unified perspective reveals a novel end-to-end system
+that improves on prior work. We also provide a qualitative
+analysis, illustrating that improved performance is associated
+with more semantically-aware embeddings. By streamlining
+the implementation and comparison of Machine Learning al-
+gorithms in the ITP context, we anticipate BAIT will be a
+springboard for future research.},
+html={https://ojs.aaai.org/index.php/AAAI/article/view/28931}
+}
+
 @article{lamont2017generalised,
   abbr={AAMAS},
   bibtex_show={true},
@@ -66,15 +136,39 @@ listening test experiment.}
 }
 
 
-@inproceedings{lamont2024bait,
-bibtex_show={true},
-abbr={AAAI},
-selected={true},
-  title={BAIT: Benchmarking (embedding) architectures for interactive theorem-proving},
-  author={Lamont, Sean and Norrish, Michael and Dezfouli, Amir and Walder, Christian and Montague, Paul},
-  booktitle={Proceedings of the AAAI Conference on Artificial Intelligence},
-  volume={38},
-  number={9},
-  pages={10607--10615},
-  year={2024}
+@article{abuadbba2025enhancing,
+  title={Enhancing Malware Fingerprinting through Analysis of Evasive Techniques},
+  author={Abuadbba, Alsharif and Lamont, Sean and Ahmed, Ejaz and Christopher, Cody and Ikram, Muhammad and Tupakula, Uday and Coscia, Daniel and Kaafar, Mohamed Ali and Nepal, Surya},
+  journal={arXiv preprint arXiv:2503.06495},
+  year={2025}
+}
+
+@inproceedings{zhao2025facing,
+  title={Facing the Challenge of Leveraging Untrained Humans in Malware Analysis},
+  author={Zhao, Benjamin Zi Hao and Asghar, Hassan Jameel and Ikram, Muhammad and Kaafar, Mohamed Ali and Lamont, Sean and Coscia, Daniel},
+  booktitle={IFIP International Conference on ICT Systems Security and Privacy Protection},
+  pages={61--75},
+  year={2025},
+  organization={Springer Nature Switzerland Cham}
+}
+
+@article{asghar2022sok,
+  title={SoK: Use of Cryptography in Malware Obfuscation},
+  author={Asghar, Hassan and Zhao, Benjamin Zi Hao and Ikram, Muhammad and Nguyen, Giang and Kaafar, Dali and Lamont, Sean and Coscia, Daniel},
+  journal={Cryptology ePrint Archive},
+  year={2022}
+}
+
+@article{ahmed2025rinser,
+  title={RINSER: Accurate API Prediction Using Masked Language Models},
+  author={Ahmed, Muhammad Ejaz and Cody, Christopher and Ikram, Muhammad and Lamont, Sean and Abuadbba, Alsharif and Camtepe, Seyit and Nepal, Surya and Kaafar, Muhammad Ali},
+  journal={arXiv preprint arXiv:2509.04887},
+  year={2025}
+}
+
+@phdthesis{lamont2019end,
+  title={An End to End Machine Learning Model for Compositional Data},
+  author={Lamont, Sean and Walder, Christian and Ong, Cheng Soon},
+  year={2019},
+  school={The Australian National University}
 }
