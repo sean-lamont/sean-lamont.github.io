@@ -3,3 +3,15 @@
 
 "JCVHT":
   url: https://link.springer.com/journal/11416
+
+"arXiv":
+  url: https://arxiv.org/
+
+"NeurIPS":
+  url: https://neurips.cc/
+
+"AAAI":
+  url: https://aaai.org/
+
+"SEC":
+  url: https://link.springer.com/conference/sec
