@@ -149,6 +149,51 @@ listening test experiment.}
   year={2025},
   arxiv={2503.06495},
   abbr={arXiv},
+  abstract={As malware detection methods become more advanced and
+widespread, malware authors respond by adopting more
+sophisticated evasion mechanisms. However, traditional file-
+level fingerprinting, such as those provided by cryptographic
+and fuzzy hashes, is often overlooked as a potential target
+of evasion. Small variants within binary components are
+commonly used in malware attacks to evade traditional fin-
+gerprinting, as confirmed by Microsoft’s discovery of the
+GoldMax variations in 2020 and 2021. Despite this, no large-
+scale empirical studies have investigated the limitations of
+traditional malware fingerprinting methods applied to actual
+samples obtained from the wild and how their effectiveness
+could be improved.
+This paper addresses these gaps by answering three key
+questions: (a) To what extent are file variants commonly
+used in malware samples? To answer this question, we con-
+duct an empirical study of a large-scale dataset of 4 million
+Windows Portable Executable (PE) files reports, 21 million
+sections, and 48 million resources, which we split chronolog-
+ically into four groups to validate our analysis. Our findings
+suggest a high prevalence of similarities in deeper parts of
+PE files between 70% to 80%, including similar APIs in Im-
+port Libraries and common executable sections. (b) What file
+variant evasive methods can be observed? To answer this
+question, we cluster files with high similarities in their Im-
+port Libraries and common executable sections and labelled
+these clusters “Resilient fingerprints” after validating their
+maliciousness ground truth through the Virustotal vendor
+labels. We then conduct a qualitative analysis across our four
+groups to identify the variant parts of the top resilient finger-
+prints. Our findings indicate that non-functional mutations
+- such as alterations in the number of sections, virtual size,
+virtual address, and section names - are being used exten-
+sively as primary evasive variant tactics. We also identify two
+executable sections of interest that are similar within each
+resilient fingerprint, which we call malicious sections (high
+entropy > 5) and camouflage sections (entropy = 0). (c) How
+can we use these identified characteristics to improve mal-
+ware fingerprinting? To answer this question, we proposed
+two novel approaches that enhance malware fingerprinting
+and enable the identification of resilient fingerprints. Using
+a large dataset of 4 million feeds from VirusTotal, our find-
+ings indicate a large potential improvement in fingerprinting,
+with more than 50% of malware being identified compared
+to 20% using traditional fingerprinting approaches.},
   pdf={fingerprint.pdf}
 }
 
@@ -184,6 +229,30 @@ abbr={SEC},
   abbr={arXiv},
   arxiv={2509.04887},
   pdf={rinser.pdf},
+  abstract={Malware authors commonly use obfuscation to hide API identities
+in binary ﬁles, making analysis diﬃcult and time-consuming for
+a human expert to understand the behavior and intent of the pro-
+gram. Automatic API prediction tools are necessary to eﬃciently
+analyze unknown binaries, facilitating rapid malware triage while
+reducing the workload on human analysts. In this paper, we present
+RINSER (AccuRate API predictioN using maSked languagE model
+leaRning), an automated framework for predicting Windows API
+(WinAPI) function names. RINSER introduces the novel concept
+of API codeprints, a set of API-relevant assembly instructions, and
+supports x86 PE binaries. RINSER relies on BERT’s masked lan-
+guage model (LM) to predict API names at scale, achieving 85.77%
+accuracy for normal binaries and 82.88% accuracy for stripped bi-
+naries. We evaluate RINSER on a large dataset of 4.7M API code-
+prints from 11,098 malware binaries, covering 4,123 unique Win-
+dows APIs, making it the largest publicly available dataset of this
+type. RINSER successfully discovered 65 obfuscated Windows APIs
+related to C2 communication, spying, and evasion in our dataset,
+which the commercial disassembler IDA failed to identify [2]. Fur-
+thermore, we compared RINSER against three state-of-the-art ap-
+proaches, showing over 20% higher prediction accuracy. We also
+demonstrated RINSER’s resilience to adversarial attacks, including
+instruction randomization and code displacement, with a perfor-
+mance drop of no more than 3%.},
   bibtex_show={true}
 }
 
@@ -194,5 +263,32 @@ abbr={SEC},
   school={The Australian National University},
   pdf={honours.pdf},
   abbr={Honours Thesis},
+  abstract={Compositional Data Analysis (CoDA) is the study of data which can be interpreted as
+ratios or counts. Data of this type manifests in many forms, ranging from microbiome
+species counts to wealth distributions. Mathematically, compositional data is known
+to exist in a simplex. This prevents many standard analysis methods, which assume
+Euclidean geometry, from being applied. Dimensionality reduction through Principal
+Component Analysis (PCA) is once such method. There are instead approaches to
+dimensionality reduction which are faithful to this compositional structure. These
+methods have been shown to preserve structures within the original data which are
+distorted by PCA.
+This thesis investigates representations of compositional data, and how they in-
+fluence supervised learning. Although there are visual examples of how PCA does
+not preserve compositional structure, it is not certain how this representation influ-
+ences performance when applied to supervised learning. By the same token, we do
+not know whether mathematically justified methods can improve performance. We
+compare standard Euclidean representations to those given by Compositional Data
+Analysis (CoDA) in terms of how they impact subsequent supervised learning perfor-
+mance. Doing this on three microbiome datasets, we found a significant improvement
+in performance when supervised learning was preceded by the CoDA methods.
+Our main contribution is the introduction of a novel end-to-end Machine Learning
+model. This model constructs a representation as a function of both a reconstruction
+and supervised loss. When testing this model on a smaller subset of the same data,
+we found it to give representations which reveal more useful structures for supervised
+learning. In these cases, this model outperformed all baseline methods including the
+CoDA based algorithms. For large dimensions, this model does not perform as well,
+which we argue is due to the relatively small sample sizes.
+Our findings add to the growing body of literature which shows the importance of
+properly justified Compositional Data Analysis.},
   bibtex_show={true}
 }
