@@ -2,6 +2,31 @@
 ---
 
 
+@inproceedings{lamont2026freelunch,
+  bibtex_show={true},
+  abbr={NeurIPS},
+  selected={true},
+  title={Free Lunch for Pass@k? Low Cost Diverse Sampling for Diffusion Language Models},
+  author={Lamont, Sean and Walder, Christian and Montague, Paul and Dezfouli, Amir and Norrish, Michael},
+  booktitle={NeurIPS},
+  year={2026},
+  arxiv={2603.04893},
+  code={https://github.com/sean-lamont/odd},
+  website={https://sean-lamont.github.io/odd/},
+  abstract={Diverse outputs in text generation are necessary for effective exploration in complex reasoning tasks, such as code generation and mathematical problem solving. Such Pass@k problems benefit from distinct candidates covering the solution space. However, traditional sampling approaches often waste computational resources on repetitive failure modes. While Diffusion Language Models have emerged as a competitive alternative to the prevailing Autoregressive paradigm, they remain susceptible to this redundancy, with independent samples frequently collapsing into similar modes. To address this, we propose a training free, low cost intervention to enhance generative diversity in Diffusion Language Models. Our approach modifies intermediate samples in a batch sequentially, where each sample is repelled from the feature space of previous samples, actively penalising redundancy. Unlike prior methods that require retraining or beam search, our strategy incurs negligible computational overhead, while ensuring that each sample contributes a unique perspective to the batch. We evaluate our method on the HumanEval and GSM8K benchmarks using the LLaDA-8B-Instruct model. Our results demonstrate significantly improved diversity and Pass@k performance across various temperature settings. As a simple modification to the sampling process, our method offers an immediate, low-cost improvement for current and future Diffusion Language Models in tasks that benefit from diverse solution search. We make our code available at https://github.com/sean-lamont/odd.}
+}
+
+@article{cullen2026room,
+  bibtex_show={true},
+  abbr={arXiv},
+  title={Room for Error: Large-Scale Simulation of Over-the-Air Acoustic Attacks},
+  author={Cullen, Andrew C. and Marchant, Neil G. and Xie, Jiani and Montague, Paul and Lamont, Sean and Standen, Maxwell and Rubinstein, Benjamin I. P.},
+  journal={arXiv preprint arXiv:2606.27701},
+  year={2026},
+  arxiv={2606.27701},
+  abstract={While voice control is rapidly becoming a ubiquitous vector of human-AI communication, the risks facing these systems remain poorly understood. This is, in part, a product of the difficulties in scaling strictly digital adversarial workflows to the physical world. These scale barriers have led the community to abstract away key acoustic factors relating to detectability and the influence of geometry on acoustics. These methodological and metrological shortcomings undermine our understanding of risk. We illuminate these issues through real-world testing, conceptual discussions, and a novel, high-throughput reality simulation framework. By testing over 8 million adversarial evaluations, we demonstrate that acoustic awareness yields relative Word Error Rate increases of up to 94.5\% under Whisper and wav2vec. We employ this framework to explore a formalize and operationalize a Dual-Form Signal to Noise Ratio to decouple source stealth from victim attack efficacy, resolving a crucial limitation in current works. This lays the groundwork for repeatable, verifiable research that embraces, rather than abstracts, the acoustic environment.}
+}
+
 @article{lamont20243d,
   bibtex_show={true},
   abbr={NeurIPS},

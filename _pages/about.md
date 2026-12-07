@@ -19,4 +19,6 @@ selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true  # includes social icons at the bottom of the page
 ---
 
-My current research focus is on AI/ML applications to Interactive Theorem Proving (ITP).  
+My current research focus is on AI/ML applications to Interactive Theorem Proving (ITP).
+
+**Honours:** Top Reviewer, NeurIPS 2026.  
